@@ -3,27 +3,27 @@
 
 /* colores de la pagina, black: #222831  grey: #393e46  beige Dark: #948979 biege: #dfd0b8*/
 
-/* Reset básico */
+/* RESET BASICO============================ */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Tipografía general */
+/* MIS TIPOGRAFIAS========================== */
 body {
     font-family: 'Segoe UI','Baskerville', 'Merriweather', 'Playfair' ;
     background-color: #222831;
     color: #333;
 }
 
-/* ======= INICIA DISEÑO NAVBAR ===================== */
+/* INICIA DISEÑO NAVBAR ===================== */
 .navbar{
     padding: 2rem;
     background-color: #1c1c1c;
     color: #fff;
     padding: 20px 40px;
-    border-bottom: 4px solid #b89f65; /* dorado */
+    border-bottom: 4px solid #b89f65; /* MI DORADO INSTITUCIONAL */
 }
 
 .navbar-collapse{
@@ -37,7 +37,7 @@ body {
 
 
 
-/* ======= SECCION MAIN DEL INDEX ======= */
+/* SECCION MAIN DE PAGINA PRINICIPAL ============== */
 .section-intro {
     background: url(../assets/img/temis-fondo.jpg) center/cover no-repeat;
     padding: 60px 40px;
@@ -75,16 +75,16 @@ body {
     text-align: justify;
 }
 
-/* ======= SECCION DE CONTACTO ======= */
+/*  SECCION DE PAGINA DE CONTACTO ======================= */
 .info-despacho {
     display: flex;
     gap: 25px;
-    align-items: stretch; /* Para que ambos tengan la misma altura */
+    align-items: stretch; /*hace que mi mapa y la imgane con tecto tengan la misma altura */
     flex-wrap: wrap;
     margin: 30px 0;
 }
 
-/* Estilo general para ambos contenedores */
+/* ESTE ES MI ESTILO GENERAL DE LOS DOS CONTENEDORS DE LA SECCION*/
 .contenedor-img-texto, 
 .mapa {
     flex: 1 1 45%;
@@ -96,14 +96,14 @@ body {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Efecto hover */
+/* DANDO DINAMISMO CON HOVER A MIS CONTENEDORES*/
 .contenedor-img-texto:hover, 
 .mapa:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 15px rgba(0,0,0,0.15);
 }
 
-/* Imagen */
+/* ESTILO DE LA IMAGEN */
 .contenedor-img-texto img {
     max-width: 100%;
     height: auto;
@@ -112,14 +112,14 @@ body {
     margin-bottom: 15px;
 }
 
-/* Texto */
+/* ESTILO DEL TEXTO */
 .contenedor-img-texto p {
     font-size: 1.05rem;
     line-height: 1.6;
     color: #333;
 }
 
-/* Mapa */
+/* ESTILO DEL MAPA */
 .mapa iframe {
     width: 100%;
     height: 100%;
@@ -128,7 +128,7 @@ body {
     border-radius: 8px;
 }
 
-
+/* ESTILO Y FONDO DE SECCION FORM */
 .formulario-contacto form {
     position: relative;
     background-image: url(../assets/img/temis-fondo.jpg);
@@ -146,7 +146,7 @@ body {
     font-family: 'Segoe UI','Baskerville', 'Merriweather', 'Playfair';
 }
 
-/* Degradado dinámico oscuro como capa */
+/* DEGRADADO OSCURO PARA MEJOR APARIENCIA */
 .formulario-contacto form::before {
     content: "";
     position: absolute;
@@ -157,13 +157,13 @@ body {
     transition: background 0.5s ease;
 }
 
-/* Contenido sobre la capa */
+/* CONTENIDO DE LA CAPA */
 .formulario-contacto form > * {
     position: relative;
     z-index: 1;
 }
 
-/* Título */
+/* TITULO DEL FORMULARIO */
 .formulario-contacto h2 {
     font-size: 2rem;
     margin-bottom: 0.8rem;
@@ -173,14 +173,14 @@ body {
     
 }
 
-/* Labels */
+/* MIS LABELS */
 .formulario-contacto label {
     font-weight: 600;
     color: #e0e0e0;
     letter-spacing: 0.03em;
 }
 
-/* Inputs, select y textarea */
+/* IINPUT, SELECT Y TEXT AREA */
 .formulario-contacto input,
 .formulario-contacto select,
 .formulario-contacto textarea {
@@ -194,7 +194,7 @@ body {
     transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
-/* Focus efectos elegantes */
+/* FOCUS PARA EFECTOS ELEGANTES EN PRUEBA */
 .formulario-contacto input:focus,
 .formulario-contacto select:focus,
 .formulario-contacto textarea:focus {
@@ -203,7 +203,7 @@ body {
     transform: scale(1.03);
 }
 
-/* Botón con animación dinámica */
+/* BOTON ENVIAR CON ANIMACION */
 .formulario-contacto button {
     background: white;
     color: #222;
@@ -231,12 +231,11 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem;
-    /* background-color: #DFD0B8; */
     border-radius: 1rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
-/* Tarjetas de información */
+/* EVENTOS EN TARJETAS */
 .info-item {
     background-color: #fafafa;
     border-left: 6px solid #b89f65;
@@ -250,7 +249,7 @@ body {
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
 }
 
-/* Títulos */
+/* IMAGENES DE TARJETAS */
 .info-item img {
     max-width: 100%;
     height: auto;
@@ -259,7 +258,7 @@ body {
     border-radius: 0.5rem;
 }
 
-/* Títulos */
+/* TITULOS DE LAS TARJETAS */
 .info-item h2 {
     margin-top: 0;
     color: #0077cc;
@@ -274,17 +273,6 @@ body {
     color: #555;
 }
 
-/* Responsivo */
-@media (max-width: 600px) {
-    .info-grid {
-    padding: 1rem;
-    }
-
-    .info-item {
-    padding: 1rem;
-    }
-}
-
 
 /* ======= DECCION MAIN DE EVENTOS ================== */
 .grid-event {
@@ -293,7 +281,7 @@ body {
     gap: 2rem;
 }
 
-/* Contenedor del video y texto al lado */
+/* CONTENEDOR DEL VIDEO Y TEXTO DE APOYO============ */
 .video-texto {
     display: flex;
     flex-wrap: wrap;
@@ -322,7 +310,7 @@ body {
     line-height: 1.6;
 }
 
-/* Galería de imágenes */
+/* GALERIA DE TARJETAS DE EVENTOS */
 .galeria {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -357,8 +345,6 @@ body {
 }
 
 
-
-
 /* ======= DECCION MAIN DE FINIQUITOS ======= */
 main {
     max-width: 1200px;
@@ -369,7 +355,7 @@ main {
     gap: 3rem;
 }
 
-/* Sección de información */
+/* SECCION DE TEXTO E IMAGEN*/
 .finiquito {
     display: flex;
     flex-wrap: wrap;
@@ -394,7 +380,7 @@ main {
     line-height: 1.6;
 }
 
-/* Formulario de cálculo */
+/* FORMULARIO DEL FINIQUITO */
 .formulario-finiquito form {
     background-color: #ffffff;
     padding: 2rem;
@@ -482,19 +468,36 @@ h5 {
 }
 
 
+/*=====================INICIA EL APARTADO RESPONSIVO ===================*/
 
-
-
-/*===================== APARTADO RESPONSIVO ===================*/
-
-
-/*================== ADAPTABLE RESPONSIVO HEADER=============== */
+/*================== ADAPTABLE RESPONSIVO NAVBAR=============== */
 @media screen  and (max-width: 767px) {
     .navbar-brand{
         display: none;
     }
     
 }
+
+/* ======= RESPONSIVE DE PAGINA PRINCIPAL =======  */
+@media (max-width: 768px) {
+    .header-container,
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar .nav-list {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .hero-image {
+        max-width: 80%;
+    }
+}
+
+
 
 /* =================RESPONSIVE EMPRESAS ======================== */
 @media (max-width: 768px) {
@@ -508,17 +511,6 @@ h5 {
 }
 }
 
-/* ===============RESPONSIVE FINIQUITOS=========================*/
-@media (max-width: 768px) {
-    .finiquito {
-    flex-direction: column;
-    text-align: center;
-    }
-
-    .formulario-finiquito form {
-    padding: 1.5rem;
-    }
-}
 
 /* =================RESPONSIVE CONTACTO ========================= */
 @media (max-width: 768px) {
@@ -544,22 +536,27 @@ h5 {
 }
 
 
-/* ======= RESPONSIVE ======= 
-@media (max-width: 768px) {
-    .header-container,
-    .hero-content {
-        flex-direction: column;
-        text-align: center;
+/* RESPONSIVO DE EVENTOS Y TARJETAS */
+@media (max-width: 600px) {
+    .info-grid {
+    padding: 1rem;
     }
 
-    .navbar .nav-list {
-        flex-direction: column;
-        gap: 10px;
-        margin-top: 10px;
-    }
-
-    .hero-image {
-        max-width: 80%;
+    .info-item {
+    padding: 1rem;
     }
 }
-*/
+
+
+
+/* ===============RESPONSIVE FINIQUITOS=========================*/
+@media (max-width: 768px) {
+    .finiquito {
+    flex-direction: column;
+    text-align: center;
+    }
+
+    .formulario-finiquito form {
+    padding: 1.5rem;
+    }
+}
